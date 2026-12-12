@@ -1,0 +1,569 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #111111;
+    color: #f4f0e8;
+    line-height: 1.6;
+}
+
+
+/* NAVIGATION BAR */
+
+header {
+    background: #090909;
+    border-bottom: 1px solid #444;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #f4f0e8;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.logo span,
+footer span {
+    color: #c5aa78;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #c5aa78;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 25px;
+}
+
+
+/* HOME HERO SECTION */
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background:
+        radial-gradient(circle at 80% 40%, #39352d, transparent 35%),
+        linear-gradient(120deg, #101010, #25231f);
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.tagline {
+    color: #c5aa78;
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 70px);
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero h1 span,
+.page-banner h1 span {
+    color: #c5aa78;
+}
+
+.hero-content > p:not(.tagline) {
+    color: #cccccc;
+    max-width: 550px;
+    margin-bottom: 30px;
+}
+
+
+/* BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn {
+    display: inline-block;
+    background: #c5aa78;
+    color: #111;
+    padding: 13px 25px;
+    text-decoration: none;
+    border: 1px solid #c5aa78;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.btn:hover {
+    background: #e0c99e;
+}
+
+.btn-outline {
+    background: transparent;
+    color: #f4f0e8;
+}
+
+
+/* SECTIONS */
+
+.section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 80px 5%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2,
+.about-section h2 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: #bdbdbd;
+}
+
+
+/* FEATURE CARDS */
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    background: #1b1b1b;
+    border: 1px solid #48443d;
+    padding: 30px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+    border-color: #c5aa78;
+}
+
+.feature-icon {
+    font-size: 38px;
+    color: #c5aa78;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: #c0c0c0;
+    margin-bottom: 18px;
+}
+
+.feature-card a {
+    color: #c5aa78;
+    text-decoration: none;
+}
+
+
+/* ABOUT SECTION */
+
+.about-section {
+    background: #201e1a;
+    padding: 70px 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.about-section > p {
+    color: #cccccc;
+}
+
+
+/* PAGE BANNER */
+
+.page-banner {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(120deg, #171717, #302b23);
+}
+
+.page-banner h1 {
+    font-size: 48px;
+    margin-bottom: 12px;
+}
+
+.page-banner p:last-child {
+    color: #cccccc;
+}
+
+
+/* SEARCH BOX */
+
+.search-box {
+    max-width: 500px;
+    margin: 0 auto 35px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 14px;
+    background: #222;
+    border: 1px solid #777;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+}
+
+.small-text {
+    color: #c5aa78;
+    font-size: 12px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #080808;
+    text-align: center;
+    padding: 35px 15px;
+    border-top: 1px solid #444;
+}
+
+footer h2 {
+    font-size: 28px;
+}
+
+footer p {
+    color: #aaaaaa;
+    margin-top: 8px;
+}
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: #090909;
+        flex-direction: column;
+        padding: 25px;
+        gap: 20px;
+        z-index: 10;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-section {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 60px 7%;
+    }
+
+    .page-banner h1 {
+        font-size: 38px;
+    }
+}
+
+/* LOGIN AND SIGNUP PAGE */
+
+.auth-body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background:
+        radial-gradient(circle at top, #39352d, transparent 45%),
+        #101010;
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 430px;
+    padding: 40px 30px;
+    background: #1b1b1b;
+    border: 1px solid #71654e;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.auth-container h1 {
+    margin-top: 30px;
+    font-size: 30px;
+}
+
+.auth-subtitle {
+    color: #aaa;
+    margin: 10px 0 25px;
+}
+
+.auth-container form {
+    text-align: left;
+}
+
+.auth-container label {
+    display: block;
+    margin: 15px 0 7px;
+    color: #ddd;
+}
+
+.auth-container input {
+    width: 100%;
+    padding: 13px;
+    background: #292929;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 5px;
+    outline: none;
+}
+
+.auth-container input:focus {
+    border-color: #c5aa78;
+}
+
+.auth-button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    background: #c5aa78;
+    color: #111;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.auth-button:hover {
+    background: #e0c99e;
+}
+
+.auth-switch {
+    margin-top: 22px;
+    color: #bbb;
+}
+
+.auth-switch a,
+.back-home {
+    color: #c5aa78;
+    text-decoration: none;
+}
+
+.back-home {
+    display: inline-block;
+    margin-top: 25px;
+}
+
+.flash-message {
+    background: #3a2929;
+    color: #ffcccc;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 15px 0;
+}
+
+/* NUDGE AUCTION PAGE */
+
+.auction-section {
+    padding: 60px 8%;
+    min-height: 70vh;
+    background: #111;
+    color: white;
+    text-align: center;
+}
+
+.auction-section h1 {
+    color: #d6b982;
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.auction-section > p {
+    color: #bbb;
+    margin-bottom: 35px;
+}
+
+.auction-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.auction-card {
+    background: #202020;
+    border: 1px solid #796746;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: left;
+}
+
+.auction-card img,
+.auction-placeholder {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.auction-placeholder {
+    background: #34302a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #d6b982;
+}
+
+.auction-card h2 {
+    color: #d6b982;
+    margin: 15px 0;
+}
+
+.auction-card p {
+    color: #ccc;
+    margin: 10px 0;
+}
+
+.auction-card h3 {
+    color: #fff;
+    margin: 15px 0;
+}
+
+.auction-button {
+    display: inline-block;
+    background: #c5aa78;
+    color: #111;
+    padding: 12px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.empty-auction {
+    grid-column: 1 / -1;
+    padding: 40px 15px;
+    color: #ddd;
+}
+
+/* ADD AUCTION FORM DESIGN */
+
+.auction-form {
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #202020;
+    border: 1px solid #796746;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+}
+
+.auction-form label {
+    color: #d6b982;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.auction-form input,
+.auction-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    background: #111;
+    color: white;
+    border: 1px solid #796746;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.auction-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.auction-form input:focus,
+.auction-form textarea:focus {
+    outline: 1px solid #d6b982;
+}
+
+.auction-form button {
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+.auction-section > p {
+    margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+    .auction-form {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .auction-section {
+        padding: 35px 5%;
+    }
+}

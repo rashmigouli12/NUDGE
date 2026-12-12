@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Deals | NUDGE</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="/" class="logo">NUDGE<span>.</span></a>
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/deals">Smart Deals</a></li>
+            <li><a href="/bidri">Bidri Collection</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="page-banner">
+    <p class="tagline">DISCOVER BETTER OFFERS</p>
+    <h1>Smart <span>Deals</span></h1>
+    <p>Find offers that match your budget and interests.</p>
+</section>
+
+<section class="section">
+    <div class="search-box">
+        <input type="text" id="dealSearch"
+        placeholder="Search deals...">
+    </div>
+
+    <div class="feature-grid" id="dealList">
+
+        <div class="feature-card deal-card">
+            <div class="feature-icon">🎧</div>
+            <h3>Headphones Offer</h3>
+            <p>Sample offer for audio accessories.</p>
+            <h3>₹1,499</h3>
+            <span class="small-text">Demo listing</span>
+        </div>
+
+        <div class="feature-card deal-card">
+            <div class="feature-icon">📚</div>
+            <h3>Books Collection</h3>
+            <p>Sample offer for students and readers.</p>
+            <h3>₹499</h3>
+            <span class="small-text">Demo listing</span>
+        </div>
+
+        <div class="feature-card deal-card">
+            <div class="feature-icon">👟</div>
+            <h3>Footwear Offer</h3>
+            <p>Sample offer on selected footwear.</p>
+            <h3>₹999</h3>
+            <span class="small-text">Demo listing</span>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <h2>NUDGE<span>.</span></h2>
+    <p>Discover deals. Make smarter choices.</p>
+</footer>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>

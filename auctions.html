@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NUDGE | Bidri Auctions</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <a href="/" class="logo">NUDGE<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/deals">Smart Deals</a></li>
+                <li><a href="/bidri">Bidri Collection</a></li>
+                <li><a href="/auctions">Auctions</a></li>
+                <li><a href="/logout">Logout</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <section class="auction-section">
+
+        <h1>Bidri Art Auctions</h1>
+        <a href="/add-auction" class="auction-button">
+    + Add Auction
+</a>
+
+        <p>Discover unique Bidri handicrafts and place your bids.</p>
+
+        <div class="auction-grid">
+
+            {% if auctions %}
+
+                {% for item in auctions %}
+
+                <div class="auction-card">
+
+                    {% if item.image %}
+                        <img src="{{ item.image }}" alt="{{ item.product_name }}">
+                    {% else %}
+                        <div class="auction-placeholder">
+                            Bidri Handicraft
+                        </div>
+                    {% endif %}
+
+                    <h2>{{ item.product_name }}</h2>
+
+                    <p>{{ item.description }}</p>
+
+                    <p>
+                        Starting Price:
+                        ₹{{ "%.2f"|format(item.starting_price) }}
+                    </p>
+
+                    <h3>
+                        Current Bid:
+                        ₹{{ "%.2f"|format(item.current_bid) }}
+                    </h3>
+
+                    <p>Seller: {{ item.seller_name }}</p>
+
+                    <p>Auction ends: {{ item.end_time }}</p>
+
+                    <a href="#" class="auction-button">
+                        Bidding Coming Soon
+                    </a>
+
+                </div>
+
+                {% endfor %}
+
+            {% else %}
+
+                <div class="empty-auction">
+                    <h2>No Active Auctions Yet</h2>
+                    <p>New Bidri product auctions will appear here.</p>
+                </div>
+
+            {% endif %}
+
+        </div>
+
+    </section>
+
+</body>
+</html>

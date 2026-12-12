@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NUDGE | Account</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body class="auth-body">
+
+    <div class="auth-container">
+
+        <a href="/" class="logo">NUDGE<span>.</span></a>
+
+        {% if page == "login" %}
+            <h1>Welcome Back</h1>
+            <p class="auth-subtitle">Login to your NUDGE account.</p>
+        {% else %}
+            <h1>Create Account</h1>
+            <p class="auth-subtitle">Join NUDGE and discover more.</p>
+        {% endif %}
+
+        {% with messages = get_flashed_messages() %}
+            {% if messages %}
+                {% for message in messages %}
+                    <p class="flash-message">{{ message }}</p>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <form method="POST">
+
+            {% if page == "signup" %}
+                <label>Full Name</label>
+                <input type="text" name="name"
+                placeholder="Enter your name" required>
+            {% endif %}
+
+            <label>Email Address</label>
+            <input type="email" name="email"
+            placeholder="Enter your email" required>
+
+            <label>Password</label>
+            <input type="password" name="password"
+            placeholder="Minimum 8 characters"
+            minlength="8" required>
+
+            <button type="submit" class="auth-button">
+                {% if page == "login" %}
+                    Login
+                {% else %}
+                    Create Account
+                {% endif %}
+            </button>
+
+        </form>
+
+        {% if page == "login" %}
+            <p class="auth-switch">
+                Don't have an account?
+                <a href="/signup">Sign Up</a>
+            </p>
+        {% else %}
+            <p class="auth-switch">
+                Already have an account?
+                <a href="/login">Login</a>
+            </p>
+        {% endif %}
+
+        <a href="/" class="back-home">← Back to Home</a>
+
+    </div>
+
+</body>
+</html>

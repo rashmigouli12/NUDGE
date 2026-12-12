@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Bidri Auction | NUDGE</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <section class="auction-section">
+        <h1>Add Your Bidri Product</h1>
+        <p>List your handicraft and let buyers place their bids.</p>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% for category, message in messages %}
+                <p>{{ message }}</p>
+            {% endfor %}
+        {% endwith %}
+
+        <form method="POST" class="auction-form">
+
+            <label>Product Name *</label>
+            <input type="text" name="product_name"
+                   placeholder="Example: Bidri Silver Vase" required>
+
+            <label>Description</label>
+            <textarea name="description"
+                      placeholder="Describe your Bidri product"></textarea>
+
+            <label>Product Image URL</label>
+            <input type="url" name="image"
+                   placeholder="Paste image URL here">
+
+            <label>Starting Price (₹) *</label>
+            <input type="number" name="starting_price"
+                   min="1" step="0.01" placeholder="Example: 1000" required>
+
+            <label>Auction End Date and Time *</label>
+            <input type="datetime-local" name="end_time" required>
+
+            <button type="submit" class="auction-button">
+                Create Auction
+            </button>
+
+        </form>
+
+        <p><a href="/auctions">Back to Auctions</a></p>
+    </section>
+
+</body>
+</html>
