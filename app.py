@@ -1,6 +1,7 @@
 
 from flask import Flask, render_template, request, redirect, url_for, session, flash
 import sqlite3
+import os
 from werkzeug.security import generate_password_hash, check_password_hash
 
 app = Flask(__name__)
@@ -15,6 +16,7 @@ def get_db():
 # Create users table
 def create_table():
     conn = get_db()
+
     conn.execute("""
         CREATE TABLE IF NOT EXISTS users (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -23,7 +25,8 @@ def create_table():
             password TEXT NOT NULL
         )
     """)
-        # Auction products table
+
+    # Auction products table
     conn.execute("""
         CREATE TABLE IF NOT EXISTS auctions (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -57,6 +60,7 @@ def create_table():
     conn.commit()
     conn.close()
 
+create_table()
 create_table()
 
 
