@@ -1,11 +1,12 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>NUDGE | Account</title>
+    <title>NUDGE | Login</title>
 
     <link rel="stylesheet"
     href="{{ url_for('static', filename='css/style.css') }}">
@@ -13,68 +14,138 @@
 
 <body class="auth-body">
 
-    <div class="auth-container">
+    <!-- VTU AND COLLEGE HEADER -->
+    <header class="college-header">
 
-        <a href="/" class="logo">NUDGE<span>.</span></a>
+        <h2>VISVESVARAYA TECHNOLOGICAL UNIVERSITY</h2>
+        <h3>Belagavi – 590014, Karnataka</h3>
 
-        {% if page == "login" %}
-            <h1>Welcome Back</h1>
-            <p class="auth-subtitle">Login to your NUDGE account.</p>
-        {% else %}
-            <h1>Create Account</h1>
-            <p class="auth-subtitle">Join NUDGE and discover more.</p>
-        {% endif %}
+        <div class="college-details">
+            <h3>DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING</h3>
+            <p>Accredited by NBA, New Delhi</p>
 
-        {% with messages = get_flashed_messages() %}
-            {% if messages %}
-                {% for message in messages %}
-                    <p class="flash-message">{{ message }}</p>
-                {% endfor %}
+            <h2>GURU NANAK DEV ENGINEERING COLLEGE</h2>
+            <p>BIDAR – MAILOOR ROAD, BIDAR</p>
+
+            <p class="academic-year">Academic Year: 2026–27</p>
+        </div>
+
+    </header>
+
+
+    <!-- LOGIN / SIGNUP SECTION -->
+    <main class="auth-main">
+
+        <div class="auth-container">
+
+            <a href="/" class="logo">NUDGE<span>.</span></a>
+
+            {% if page == "login" %}
+                <h1>Welcome Back</h1>
+                <p class="auth-subtitle">
+                    Login to your NUDGE account.
+                </p>
+            {% else %}
+                <h1>Create Account</h1>
+                <p class="auth-subtitle">
+                    Join NUDGE and discover more.
+                </p>
             {% endif %}
-        {% endwith %}
 
-        <form method="POST">
 
-            {% if page == "signup" %}
-                <label>Full Name</label>
-                <input type="text" name="name"
-                placeholder="Enter your name" required>
-            {% endif %}
-
-            <label>Email Address</label>
-            <input type="email" name="email"
-            placeholder="Enter your email" required>
-
-            <label>Password</label>
-            <input type="password" name="password"
-            placeholder="Minimum 8 characters"
-            minlength="8" required>
-
-            <button type="submit" class="auth-button">
-                {% if page == "login" %}
-                    Login
-                {% else %}
-                    Create Account
+            <!-- FLASH MESSAGE -->
+            {% with messages = get_flashed_messages() %}
+                {% if messages %}
+                    {% for message in messages %}
+                        <p class="flash-message">{{ message }}</p>
+                    {% endfor %}
                 {% endif %}
-            </button>
+            {% endwith %}
 
-        </form>
 
-        {% if page == "login" %}
-            <p class="auth-switch">
-                Don't have an account?
-                <a href="/signup">Sign Up</a>
-            </p>
-        {% else %}
-            <p class="auth-switch">
-                Already have an account?
-                <a href="/login">Login</a>
-            </p>
-        {% endif %}
+            <!-- FORM -->
+            <form method="POST">
 
-        <a href="/" class="back-home">← Back to Home</a>
+                {% if page == "signup" %}
+                    <label>Full Name</label>
+                    <input
+                        type="text"
+                        name="name"
+                        placeholder="Enter your name"
+                        required
+                    >
+                {% endif %}
 
-    </div>
+                <label>Email Address</label>
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label>Password</label>
+                <input
+                    type="password"
+                    name="password"
+                    placeholder="Minimum 8 characters"
+                    minlength="8"
+                    required
+                >
+
+                <button type="submit" class="auth-button">
+                    {% if page == "login" %}
+                        Login
+                    {% else %}
+                        Create Account
+                    {% endif %}
+                </button>
+
+            </form>
+
+
+            <!-- LOGIN / SIGNUP LINK -->
+            {% if page == "login" %}
+                <p class="auth-switch">
+                    Don't have an account?
+                    <a href="/signup">Sign Up</a>
+                </p>
+            {% else %}
+                <p class="auth-switch">
+                    Already have an account?
+                    <a href="/login">Login</a>
+                </p>
+            {% endif %}
+
+            <a href="/" class="back-home">← Back to Home</a>
+
+        </div>
+
+    </main>
+
+
+    <!-- PROJECT TEAM DETAILS -->
+    <footer class="project-team">
+
+        <h4>PROJECT DEVELOPED BY</h4>
+
+        <p>
+            Rakhi Patil (3GN24CS110)
+            <span>•</span>
+            Priya Chila (3GN24CS105)
+        </p>
+
+        <p>
+            Rashmi Gouli (3GN24CS112)
+            <span>•</span>
+            Renuka Patil (3GN24CS113)
+        </p>
+
+        <p class="guide-name">
+            Under the Guidance of: Prof. Guruprasad
+        </p>
+
+    </footer>
 
 </body>
 </html>
