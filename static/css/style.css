@@ -567,3 +567,322 @@ footer p {
         padding: 35px 5%;
     }
 }
+
+
+/* NUDGE PROJECT INFORMATION */
+
+.project-info {
+    width: 90%;
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #171717;
+    border: 1px solid #a58b61;
+    border-radius: 14px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.project-info h2 {
+    color: #d6b77a;
+    margin-bottom: 25px;
+}
+
+.team-table-wrapper {
+    overflow-x: auto;
+}
+
+.team-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.team-table th,
+.team-table td {
+    padding: 14px;
+    border: 1px solid #555;
+    text-align: center;
+}
+
+.team-table th {
+    background: #292929;
+    color: #d6b77a;
+}
+
+.team-table td {
+    color: #eeeeee;
+}
+
+.college-info {
+    margin-top: 25px;
+    line-height: 1.9;
+}
+
+.college-info strong {
+    color: #d6b77a;
+}
+
+@media (max-width: 600px) {
+    .project-info {
+        padding: 18px 12px;
+    }
+
+    .team-table th,
+    .team-table td {
+        padding: 10px 6px;
+        font-size: 13px;
+    }
+}
+
+/* COLLEGE HEADER */
+.college-header {
+    text-align: center;
+    padding: 22px 15px 10px;
+    color: #eeeeee;
+    line-height: 1.5;
+}
+
+.college-header p {
+    font-size: 12px;
+    margin: 3px 0;
+}
+
+.college-header h2 {
+    color: #d6b77a;
+    font-size: 19px;
+    margin: 8px 0 2px;
+}
+
+.college-header h3 {
+    font-size: 13px;
+    margin: 10px 0 3px;
+}
+
+.college-header .vtu-name {
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.academic-year {
+    color: #d6b77a;
+    font-weight: bold;
+    margin-top: 8px !important;
+}
+
+
+/* PROJECT TEAM */
+.project-team {
+    text-align: center;
+    margin: 20px 10px;
+    padding: 15px;
+    border-top: 1px solid #555;
+}
+
+.project-team h4 {
+    color: #d6b77a;
+    font-size: 13px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.project-team p {
+    color: #cccccc;
+    font-size: 11px;
+    line-height: 1.8;
+    margin: 3px 0;
+}
+
+.project-team .guide-name {
+    color: #d6b77a;
+    margin-top: 8px;
+}
+
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+
+    .college-header {
+        padding: 15px 8px;
+    }
+
+    .college-header .vtu-name {
+        font-size: 13px;
+    }
+
+    .college-header h2 {
+        font-size: 16px;
+    }
+
+    .college-header h3 {
+        font-size: 11px;
+    }
+
+    .project-team p {
+        font-size: 10px;
+    }
+}
+
+/* =================================
+   NUDGE LOGIN PAGE LAYOUT
+================================= */
+
+.auth-body {
+    display: block !important;
+    min-height: 100vh;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background: #080808;
+    color: #eeeeee;
+}
+
+
+/* COLLEGE HEADER */
+
+.college-header {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    padding: 20px 15px 18px;
+    background: #171717;
+    border-top: 1px solid #555;
+    border-bottom: 1px solid #8b7955;
+}
+
+.college-header h2 {
+    color: #d6c39b;
+    font-size: 22px;
+    margin: 0 0 10px;
+    letter-spacing: 0.5px;
+}
+
+.college-header h3 {
+    color: #eeeeee;
+    font-size: 17px;
+    margin: 8px 0;
+}
+
+.college-header p {
+    color: #dddddd;
+    font-size: 14px;
+    margin: 7px 0;
+}
+
+.college-header .college-details {
+    border-top: 1px solid #514a3b;
+    margin-top: 15px;
+    padding-top: 12px;
+}
+
+.college-header .college-details h2 {
+    color: #eeeeee;
+    font-size: 21px;
+    margin-top: 12px;
+}
+
+.college-header .college-details h3 {
+    color: #d6c39b;
+}
+
+.college-header .academic-year {
+    color: #d6b77a;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+
+/* LOGIN BOX */
+
+.auth-main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 30px 15px 15px;
+    box-sizing: border-box;
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 430px;
+    box-sizing: border-box;
+    margin: 0 auto;
+}
+
+
+/* PROJECT TEAM AT BOTTOM */
+
+.project-team {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    background: #171717;
+    border-top: 1px solid #514a3b;
+    padding: 18px 10px;
+    margin: 25px 0 0;
+}
+
+.project-team h4 {
+    color: #d6b77a;
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin: 0 0 10px;
+}
+
+.project-team p {
+    color: #eeeeee;
+    font-size: 12px;
+    line-height: 1.8;
+    margin: 4px 0;
+}
+
+.project-team span {
+    color: #d6b77a;
+    padding: 0 5px;
+}
+
+.project-team .guide-name {
+    color: #d6b77a;
+    margin-top: 9px;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .college-header {
+        padding: 16px 8px;
+    }
+
+    .college-header h2 {
+        font-size: 17px;
+    }
+
+    .college-header h3 {
+        font-size: 13px;
+    }
+
+    .college-header p {
+        font-size: 12px;
+    }
+
+    .college-header .college-details h2 {
+        font-size: 16px;
+    }
+
+    .auth-main {
+        padding: 25px 12px 10px;
+    }
+
+    .auth-container {
+        max-width: 100%;
+    }
+
+    .project-team p {
+        font-size: 10px;
+    }
+}
