@@ -886,3 +886,158 @@ footer p {
         font-size: 10px;
     }
 }
+
+/* BIDRI PRODUCT COLLECTION */
+
+.bidri-card {
+    overflow: hidden;
+    text-align: center;
+    padding: 15px;
+}
+
+.bidri-image {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background: #ffffff;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.bidri-card h3 {
+    margin: 10px 0;
+}
+
+.bidri-card p {
+    min-height: 45px;
+}
+
+.bidri-card .small-text {
+    color: #c5a46d;
+    font-size: 12px;
+}
+
+/* SMART DEALS PRODUCT IMAGES */
+
+.deal-category {
+    margin-bottom: 55px;
+}
+
+.deal-category .section-heading {
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.deal-category .section-heading h2 {
+    color: #d6b77a;
+}
+
+.deal-image {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    background: #eee;
+}
+
+.deal-card {
+    overflow: hidden;
+    text-align: center;
+    padding: 15px;
+}
+
+.deal-card p {
+    min-height: 45px;
+}
+
+.deal-card .small-text {
+    color: #c5a46d;
+    font-size: 12px;
+}
+
+#dealSearch {
+    width: 100%;
+    max-width: 600px;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #c5a46d;
+    outline: none;
+}
+
+.search-box {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+@media (max-width: 600px) {
+    .deal-image {
+        height: 180px;
+    }
+
+    .deal-category {
+        margin-bottom: 35px;
+    }
+}
+
+/* BIDRI PRODUCT COLLECTION */
+
+.bidri-card {
+    overflow: hidden;
+    text-align: center;
+    padding: 15px;
+}
+
+.bidri-image {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background: #ffffff;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.bidri-card h3 {
+    margin: 10px 0;
+}
+
+.bidri-card p {
+    min-height: 55px;
+}
+
+.bidri-card .small-text {
+    color: #c5a46d;
+    font-size: 12px;
+}
+
+/* AUCTION BUTTON */
+
+.auction-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 20px;
+    background: #c5a46d;
+    color: #111111;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.auction-btn:hover {
+    background: #e0c28b;
+    transform: translateY(-2px);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    .bidri-image {
+        height: 180px;
+    }
+
+    .auction-btn {
+        width: 90%;
+    }
+}
